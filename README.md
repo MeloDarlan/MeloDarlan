@@ -10,7 +10,7 @@
 - 🚀 Currently working in [Convidaí](https://github.com/convidai)
 
 ## 🛠️ Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,docker,postgres,py,flask,java,spring,,nodejs,ts,react,threejs,vite,godot)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,docker,postgres,py,flask,java,spring,nodejs,ts,react,vite,godot)](https://skillicons.dev)
 
 ## 📷 Visual Stack
 [![My Skills](https://skillicons.dev/icons?i=ae,pr,ps,blender,figma,obsidian)](https://skillicons.dev)
